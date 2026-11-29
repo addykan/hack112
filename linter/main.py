@@ -41,7 +41,7 @@ insults = {
                 That would make my life a lot easier!''', "IndexError.gif"),
     'KeyError': ("You deserve a kick in the nuts.", "KeyError.gif"),
     'MemoryError': ("I wouldn’t trust you running a bath let alone a restaurant", "MemoryError.gif"),
-    'ModuleNotFoundError': ("What are you? An idiot sandwich", "ModuleNotFoundError"),
+    'ModuleNotFoundError': ("What are you? An idiot sandwich", "ModuleNotFoundError.gif"),
     'NameError': ('''I’ve never, ever, ever, ever, ever met someone I believe in as 
                 little as you.''', "NameError.gif"),
     'OverflowError': ("There’s enough garlic in here to kill every vampire in Europe.", "OverflowError.gif"),
